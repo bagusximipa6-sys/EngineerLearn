@@ -1,0 +1,6 @@
+{
+  "name": "KarierData — Kurikulum Data Engineer 12 Bulan",
+  "description": "Kurikulum belajar lengkap Python, R, Hadoop, dan ekosistem Big Data dari nol hingga profesional untuk jalur Data Engineer (3 jam/hari) lengkap dengan panduan instalasi Windows 11 dan proyek nyata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
